@@ -1,1 +1,1 @@
-Menemen soğanlı hazırlanır.
+Menemen soğanlı veya soğansız hazırlanabilir.
